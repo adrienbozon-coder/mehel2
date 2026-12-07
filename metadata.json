@@ -1,0 +1,6 @@
+{
+  "name": "Mehel — Assistant Personnel d'Adrien Bozon",
+  "description": "Assistant vocal multilingue d'Adrien Bozon (français, anglais, espagnol, portugais, coréen) et dossier de candidature Marketing 360° & Business Development.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
